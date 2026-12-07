@@ -1,0 +1,6 @@
+{
+  "name": "HUMAN MAP — Explore the Human Body",
+  "description": "An interactive 3D human anatomy atlas, medical encyclopedia, clinical learning academy, and AI medical tutor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
